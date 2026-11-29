@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Holographic city map concept art">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070311"/><stop offset=".6" stop-color="#0c0620"/><stop offset="1" stop-color="#150726"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#26e6c8" stop-opacity=".5"/><stop offset="1" stop-color="#26e6c8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#ff2e88" stop-opacity=".55"/><stop offset="1" stop-color="#ff2e88" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="route" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#26e6c8"/><stop offset=".55" stop-color="#ff2e88"/><stop offset="1" stop-color="#ffd24a"/>
+    </linearGradient>
+    <filter id="b8" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+    <filter id="b2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2"/></filter>
+    <pattern id="scan" width="3" height="3" patternUnits="userSpaceOnUse"><rect width="3" height="1.1" fill="#000" opacity=".28"/></pattern>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#26e6c8" opacity=".22"/></pattern>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <circle cx="600" cy="200" r="300" fill="url(#glow2)" opacity=".55"/>
+  <circle cx="250" cy="330" r="300" fill="url(#glow)" opacity=".6"/>
+  <rect width="800" height="500" fill="url(#dots)"/>
+
+  <!-- perspective floor -->
+  <g stroke="#26e6c8" opacity=".5" stroke-width="1">
+    <path d="M0 500 400 250M100 500 400 250M200 500 400 250M300 500 400 250M500 500 400 250M600 500 400 250M700 500 400 250M800 500 400 250"/>
+    <path d="M0 262h800M0 286h800M0 320h800M0 368h800M0 430h800M0 500h800" opacity=".55"/>
+  </g>
+  <g stroke="#ff2e88" opacity=".35" stroke-width="1">
+    <path d="M400 250 400 500M250 500 400 250M550 500 400 250"/>
+  </g>
+
+  <!-- blocks -->
+  <g fill="#26e6c8" opacity=".09" stroke="#26e6c8" stroke-width="1" stroke-opacity=".45">
+    <path d="M330 320h40v26h-40zM380 300h52v20h-52zM300 360h60v30h-60zM440 340h44v34h-44zM360 410h70v36h-70zM480 300h34v44h-34zM240 400h50v34h-50z"/>
+  </g>
+
+  <!-- route -->
+  <path d="M170 430 250 386 300 400 342 340 420 352 470 288 552 300 620 236" fill="none" stroke="url(#route)" stroke-width="10" opacity=".28" filter="url(#b8)" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M170 430 250 386 300 400 342 340 420 352 470 288 552 300 620 236" fill="none" stroke="url(#route)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#0a0414" stroke="#26e6c8" stroke-width="2.4">
+    <circle cx="170" cy="430" r="6"/><circle cx="300" cy="400" r="6"/><circle cx="420" cy="352" r="6"/><circle cx="552" cy="300" r="6"/>
+  </g>
+  <circle cx="620" cy="236" r="7" fill="#ffd24a"/>
+  <circle cx="620" cy="236" r="16" fill="none" stroke="#ffd24a" stroke-width="1.4" opacity=".7"/>
+  <circle cx="620" cy="236" r="28" fill="none" stroke="#ffd24a" stroke-width="1" opacity=".3"/>
+
+  <!-- floating panels -->
+  <g opacity=".9">
+    <rect x="52" y="60" width="188" height="86" rx="8" fill="#0b0620" fill-opacity=".72" stroke="#26e6c8" stroke-opacity=".55"/>
+    <rect x="66" y="74" width="62" height="6" rx="3" fill="#26e6c8" opacity=".9"/>
+    <rect x="66" y="90" width="140" height="4" rx="2" fill="#7de6da" opacity=".35"/>
+    <rect x="66" y="100" width="112" height="4" rx="2" fill="#7de6da" opacity=".25"/>
+    <rect x="66" y="116" width="42" height="16" rx="4" fill="#ff2e88" opacity=".8"/>
+    <rect x="116" y="116" width="42" height="16" rx="4" fill="#26e6c8" opacity=".25"/>
+  </g>
+  <g opacity=".9">
+    <rect x="596" y="352" width="152" height="92" rx="8" fill="#0b0620" fill-opacity=".72" stroke="#ff2e88" stroke-opacity=".5"/>
+    <circle cx="622" cy="380" r="12" fill="none" stroke="#ff2e88" stroke-width="3" opacity=".8"/>
+    <rect x="644" y="372" width="82" height="5" rx="2" fill="#ffb3d4" opacity=".7"/>
+    <rect x="644" y="384" width="56" height="4" rx="2" fill="#ffb3d4" opacity=".3"/>
+    <g fill="#ff2e88" opacity=".7"><rect x="614" y="408" width="6" height="18"/><rect x="626" y="400" width="6" height="26"/><rect x="638" y="412" width="6" height="14"/><rect x="650" y="404" width="6" height="22"/><rect x="662" y="396" width="6" height="30"/></g>
+  </g>
+
+  <!-- hud text marks -->
+  <g font-family="monospace" font-size="10" letter-spacing="2" fill="#7de6da" opacity=".7">
+    <text x="52" y="44">EMOTION // MULTIMODAL</text>
+    <text x="748" y="466" text-anchor="end">SPEECH + FACIAL</text>
+  </g>
+  <rect width="800" height="500" fill="url(#scan)" opacity=".6"/>
+  <rect width="800" height="500" fill="none" stroke="#26e6c8" stroke-opacity=".25"/>
+</svg>

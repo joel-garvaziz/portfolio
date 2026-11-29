@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Neon weather dashboard concept art">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#06101c"/><stop offset=".5" stop-color="#0b1430"/><stop offset="1" stop-color="#191034"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#ffd24a" stop-opacity=".65"/><stop offset="1" stop-color="#ffd24a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="coolGlow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#26e6c8" stop-opacity=".4"/><stop offset="1" stop-color="#26e6c8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff3c4"/><stop offset="1" stop-color="#ff8a3d"/>
+    </linearGradient>
+    <linearGradient id="rain" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#26e6c8" stop-opacity="0"/><stop offset="1" stop-color="#26e6c8" stop-opacity=".85"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#5b8cff" stroke-width="1" opacity=".14"/>
+    </pattern>
+    <pattern id="scan" width="3" height="3" patternUnits="userSpaceOnUse"><rect width="3" height="1" fill="#000" opacity=".25"/></pattern>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <circle cx="590" cy="150" r="270" fill="url(#sunGlow)"/>
+  <circle cx="150" cy="430" r="260" fill="url(#coolGlow)"/>
+  <rect width="800" height="500" fill="url(#grid)"/>
+
+  <!-- sun and cloud -->
+  <g transform="translate(300 118)">
+    <circle cx="110" cy="70" r="66" fill="url(#sun)" opacity=".92"/>
+    <g stroke="#ffd24a" stroke-width="3" stroke-linecap="round" opacity=".8">
+      <path d="M110 -18v-14M110 172v14M22 70H8M212 70h14M47 7 37-3M173 133l10 10M173 7l10-10M47 133l-10 10"/>
+    </g>
+    <path d="M40 150a38 38 0 0 1 38-38 46 46 0 0 1 88 8 32 32 0 0 1 6 64H70a30 30 0 0 1-30-34Z" fill="#13213c" stroke="#7fa8ff" stroke-opacity=".6" stroke-width="2"/>
+    <path d="M90 186v24M126 186v30M162 186v20" stroke="url(#rain)" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <!-- dashboard panel -->
+  <rect x="80" y="300" width="640" height="140" rx="16" fill="#070d1e" fill-opacity=".72" stroke="#26e6c8" stroke-opacity=".3"/>
+  <rect x="80" y="300" width="640" height="38" rx="16" fill="#ffffff" fill-opacity=".03"/>
+  <circle cx="106" cy="319" r="4" fill="#ff2e88"/><circle cx="122" cy="319" r="4" fill="#ffd24a"/><circle cx="138" cy="319" r="4" fill="#26e6c8"/>
+  <rect x="166" y="313" width="110" height="9" rx="4" fill="#7fa8ff" opacity=".5"/>
+  <text x="666" y="324" text-anchor="end" font-family="monospace" font-size="11" fill="#8ffff0">SAMPLE</text>
+
+  <g font-family="monospace" fill="#fff3e6">
+    <text x="118" y="382" font-size="32" fill="#ffd24a">28°</text>
+    <text x="118" y="406" font-size="10" fill="#a9bdd8">TEMPERATURE</text>
+    <text x="320" y="382" font-size="32" fill="#26e6c8">64%</text>
+    <text x="320" y="406" font-size="10" fill="#a9bdd8">HUMIDITY</text>
+    <text x="522" y="382" font-size="32" fill="#ff8a3d">12 km/h</text>
+    <text x="522" y="406" font-size="10" fill="#a9bdd8">WIND SPEED</text>
+  </g>
+  <g stroke="#ffffff" stroke-opacity=".12">
+    <path d="M292 362v54M494 362v54"/>
+  </g>
+
+  <rect width="800" height="500" fill="url(#scan)" opacity=".35"/>
+</svg>

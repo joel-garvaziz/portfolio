@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<!--
+  JOEL GARVAZIZ — PORTFOLIO 2026
+  Hand-built with plain HTML, CSS and JavaScript. No build step, no dependencies.
+
+  To update the site, edit the matching section in this file
+  (see README.md for a map).
+  Colours, fonts and spacing live at the top of css/style.css (see :root).
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Joel Garvaziz — Portfolio 2026</title>
+<meta name="description" content="Joel Garvaziz — B.Tech Computer Science and Engineering at Saintgits College of Engineering (Autonomous). Software development, programming, machine learning and core computer science.">
+<meta name="theme-color" content="#0b0614">
+<meta property="og:title" content="Joel Garvaziz — Portfolio 2026">
+<meta property="og:description" content="B.Tech Computer Science and Engineering at Saintgits College of Engineering (Autonomous).">
+<meta property="og:type" content="website">
+
+<script>
+  // Apply the saved theme before first paint to avoid a flash. Dark is the default.
+  (function () {
+    try {
+      var saved = localStorage.getItem("jg-theme");
+      document.documentElement.setAttribute("data-theme", saved === "light" ? "light" : "dark");
+    } catch (e) {
+      document.documentElement.setAttribute("data-theme", "dark");
+    }
+  })();
+</script>
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23ffd24a'/%3E%3Cstop offset='.5' stop-color='%23ff2e88'/%3E%3Cstop offset='1' stop-color='%23d63bff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='url(%23g)'/%3E%3Ctext x='32' y='45' font-family='Arial Black,Arial' font-size='30' font-weight='900' text-anchor='middle' fill='%2312060f'%3EJG%3C/text%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Chakra+Petch:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add('js');</script>
+<noscript><style>
+  .boot { display: none; }
+  .nav { position: relative; }
+  .nav__inner { height: auto; padding: 12px 0; flex-wrap: wrap; }
+  .nav__links { display: flex !important; flex-wrap: wrap; gap: 8px 18px; width: 100%; order: 3; }
+  .nav__toggle, .nav__hire, .sound, #copyMail, .theme-toggle { display: none !important; }
+  .hero { min-height: auto; padding: 48px 0; }
+</style></noscript>
+</head>
+<body>
+
+<!-- ============ BOOT SEQUENCE ============ -->
+<div class="boot" id="boot" aria-label="Loading portfolio">
+  <div class="boot__glow" aria-hidden="true"></div>
+  <div class="boot__inner">
+    <p class="boot__tag">GARVAZIZ INDUSTRIES PRESENTS</p>
+    <div class="boot__logo" aria-hidden="true">JG</div>
+    <p class="boot__title">Portfolio <span>2026</span></p>
+    <div class="boot__bar" id="bootBar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i></i></div>
+    <div class="boot__meta">
+      <span id="bootStatus">LOADING ASSETS</span>
+      <span id="bootPct">0%</span>
+    </div>
+    <button class="boot__skip" id="bootSkip" type="button">Press to skip</button>
+  </div>
+</div>
+
+<!-- ============ CHROME ============ -->
+<div class="progress" aria-hidden="true"><i id="progressBar"></i></div>
+<div class="grain" aria-hidden="true"></div>
+<div class="cursor" id="cursor" aria-hidden="true"></div>
+<div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <div class="wrap nav__inner">
+    <a class="brand" href="#home" aria-label="Joel Garvaziz — home">
+      <span class="brand__mark" aria-hidden="true">JG</span>
+      <span class="brand__name">Joel Garvaziz<small>Portfolio 2026</small></span>
+    </a>
+
+    <nav aria-label="Primary">
+      <ul class="nav__links" id="navLinks">
+        <li><a href="#character">Character</a></li>
+        <li><a href="#loadout">Loadout</a></li>
+        <li><a href="#missions">Missions</a></li>
+        <li><a href="#journey">Journey</a></li>
+        <li><a href="#credentials">Credentials</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="nav__actions">
+      <button class="theme-toggle" id="themeToggle" type="button" aria-pressed="false" aria-label="Switch to light theme" title="Switch theme">
+        <svg class="theme-toggle__sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4"/>
+          <path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.66 6.34l1.41-1.41"/>
+        </svg>
+        <svg class="theme-toggle__moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M20.5 14.5A8.5 8.5 0 1 1 9.5 3.5a7 7 0 0 0 11 11Z"/>
+        </svg>
+      </button>
+      <button class="sound" id="soundBtn" type="button" aria-pressed="false" aria-label="Toggle ambient sound">
+        <span class="sound__bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        <span class="sound__label">Sound</span>
+      </button>
+      <a class="btn btn--primary btn--sm nav__hire" href="#contact">Hire me</a>
+      <button class="nav__toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ============ MOBILE MENU ============ -->
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <div class="mobile-menu__top">
+    <span class="mobile-menu__label">Navigation</span>
+    <button class="mobile-menu__close" id="menuClose" type="button" aria-label="Close menu">&times;</button>
+  </div>
+  <nav aria-label="Mobile">
+    <ul class="mobile-menu__links">
+      <li><a href="#home"><span>00</span>Home</a></li>
+      <li><a href="#character"><span>01</span>Character</a></li>
+      <li><a href="#loadout"><span>02</span>Loadout</a></li>
+      <li><a href="#missions"><span>03</span>Missions</a></li>
+      <li><a href="#journey"><span>04</span>Journey</a></li>
+      <li><a href="#credentials"><span>05</span>Credentials</a></li>
+      <li><a href="#contact"><span>06</span>Contact</a></li>
+    </ul>
+  </nav>
+  <p class="mobile-menu__foot">Kottayam, Kerala · B.Tech CSE 2027</p>
+</div>
+
+<main id="main">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="home">
+    <div class="hero__bg" id="heroBg" aria-hidden="true">
+      <img src="assets/img/hero.svg" alt="" fetchpriority="high">
+    </div>
+    <div class="hero__scrim" aria-hidden="true"></div>
+    <div class="hero__grid" aria-hidden="true"></div>
+
+    <div class="wrap hero__inner">
+      <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Leonida State <span class="slash">//</span> Portfolio 2026</p>
+
+      <h1 class="hero__title">
+        <span class="line line--1">Joel</span>
+        <span class="line line--2">Garvaziz</span>
+      </h1>
+
+      <p class="hero__sub">
+        Final-year <strong>Computer Science</strong> undergraduate with foundational knowledge in
+        <strong>software development, programming, machine learning</strong>, and core computer science concepts.
+      </p>
+
+      <div class="hero__actions">
+        <a class="btn btn--primary" href="#missions">
+          View missions
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a class="btn btn--ghost" href="#character">Meet the character</a>
+      </div>
+
+      <div class="hud">
+        <div class="hud__item">
+          <p class="hud__k">Location</p>
+          <p class="hud__v">Kottayam, Kerala</p>
+        </div>
+        <div class="hud__item">
+          <p class="hud__k">Status</p>
+          <p class="hud__v"><span class="pulse" aria-hidden="true"></span> Final-year student</p>
+        </div>
+        <div class="hud__item">
+          <p class="hud__k">Class</p>
+          <p class="hud__v">B.Tech CSE &middot; 2027</p>
+        </div>
+        <div class="hud__item">
+          <p class="hud__k">Local time</p>
+          <p class="hud__v" id="clock">IST —:—</p>
+        </div>
+      </div>
+    </div>
+
+    <a class="scroll-cue" href="#character" aria-label="Scroll to character section">
+      <span>Scroll</span>
+      <i aria-hidden="true"></i>
+    </a>
+  </section>
+
+  <!-- ============ MARQUEE ============ -->
+  <div class="band" aria-hidden="true">
+    <div class="marquee">
+      <div class="marquee__track">
+        <span>Software development <b>✦</b> Programming <b>✦</b> Machine learning <b>✦</b> Core computer science <b>✦</b> Software development <b>✦</b> Programming <b>✦</b> Machine learning <b>✦</b> Core computer science <b>✦</b></span>
+        <span>Software development <b>✦</b> Programming <b>✦</b> Machine learning <b>✦</b> Core computer science <b>✦</b> Software development <b>✦</b> Programming <b>✦</b> Machine learning <b>✦</b> Core computer science <b>✦</b></span>
+      </div>
+    </div>
+    <div class="marquee marquee--ghost">
+      <div class="marquee__track marquee__track--rev">
+        <span>Flutter Developer Intern · KMRL <b>✦</b> Membership Chair · SWAG <b>✦</b> Public Relations Assistant · AURA <b>✦</b> Flutter Developer Intern · KMRL <b>✦</b> Membership Chair · SWAG <b>✦</b> Public Relations Assistant · AURA <b>✦</b></span>
+        <span>Flutter Developer Intern · KMRL <b>✦</b> Membership Chair · SWAG <b>✦</b> Public Relations Assistant · AURA <b>✦</b> Flutter Developer Intern · KMRL <b>✦</b> Membership Chair · SWAG <b>✦</b> Public Relations Assistant · AURA <b>✦</b></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ 01 CHARACTER ============ -->
+  <section class="section" id="character">
+    <div class="wrap">
+      <header class="head reveal">
+        <p class="kicker">01 — Dossier</p>
+        <h2>The <em>character</em></h2>
+        <p>Player one. Final-year Computer Science undergraduate at Saintgits College of Engineering (Autonomous).</p>
+      </header>
+
+      <div class="dossier">
+        <!-- ID card -->
+        <div class="idcard reveal" id="idcard">
+          <div class="idcard__media">
+            <button class="idcard__flip" id="photoFlip" type="button" aria-pressed="false" aria-label="Flip to photo card">
+              <span class="idcard__flip-inner">
+                <span class="idcard__face idcard__face--front">
+                  <img src="assets/img/myphoto.webp" alt="Joel Garvaziz" loading="lazy">
+                </span>
+                <span class="idcard__face idcard__face--back">
+                  <img src="assets/img/photocard.webp" alt="Alternate photo card of Joel Garvaziz" loading="lazy">
+                  <span class="idcard__quote">&ldquo;Why so serious?&rdquo;<small>&mdash; The Dark Knight</small></span>
+                </span>
+              </span>
+            </button>
+            <span class="idcard__stamp" aria-hidden="true">Classified</span>
+            <span class="corner corner--tl" aria-hidden="true"></span>
+            <span class="corner corner--tr" aria-hidden="true"></span>
+            <span class="corner corner--bl" aria-hidden="true"></span>
+            <span class="corner corner--br" aria-hidden="true"></span>
+          </div>
+          <div class="idcard__body">
+            <p class="idcard__id">ID // B.TECH CSE &middot; 2027</p>
+            <h3>Joel Garvaziz</h3>
+            <p class="idcard__role">Computer Science undergraduate &middot; Class of 2027</p>
+
+            <div class="idcard__wanted">
+              <span>Wanted</span>
+              <span class="stars" role="img" aria-label="Decorative stars">★★★★★</span>
+            </div>
+
+            <ul class="idcard__meta">
+              <li><span>Status</span><b class="ok">Final-year student</b></li>
+              <li><span>Base</span><b>Kottayam, Kerala</b></li>
+              <li><span>Semester</span><b>7</b></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Bio -->
+        <div class="bio reveal" style="--d:.12s">
+          <p class="bio__lead">
+            Final-year <strong>Computer Science</strong> undergraduate with foundational knowledge in
+            <strong>software development, programming, machine learning</strong>, and core computer science concepts.
+          </p>
+          <p>
+            B.Tech Computer Science &amp; Engineering at
+            <strong>Saintgits College of Engineering (Autonomous)</strong> — Semester 7, CGPA 7.67.
+          </p>
+
+          <dl class="facts">
+            <div><dt>Degree</dt><dd>B.Tech Computer Science &amp; Engineering</dd></div>
+            <div><dt>Institution</dt><dd>Saintgits College of Engineering (Autonomous)</dd></div>
+            <div><dt>Duration</dt><dd>2023 — 2027</dd></div>
+            <div><dt>Semester</dt><dd>7</dd></div>
+            <div><dt>CGPA</dt><dd>7.67</dd></div>
+            <div><dt>Focus</dt><dd>Software development &middot; Programming &middot; Machine learning &middot; Core CS</dd></div>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 02 LOADOUT ============ -->
+  <section class="section section--alt" id="loadout">
+    <div class="wrap">
+      <header class="head reveal">
+        <p class="kicker">02 — Loadout</p>
+        <h2>Weapons of <em>choice</em></h2>
+        <p>Languages, frameworks, tools and platforms.</p>
+      </header>
+
+      <div class="loadout">
+        <article class="loadout__card reveal">
+          <div class="loadout__top">
+            <span class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6 3 12l5 6M16 6l5 6-5 6M13.5 4l-3 16"/></svg>
+            </span>
+            <span class="loadout__num">01</span>
+          </div>
+          <h3>Languages</h3>
+          <ul class="tags">
+            <li>C</li><li>Python</li><li>SQL</li><li>PL/SQL</li><li>HTML</li><li>CSS</li><li>JavaScript</li>
+          </ul>
+        </article>
+
+        <article class="loadout__card reveal" style="--d:.06s">
+          <div class="loadout__top">
+            <span class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4M7 8h4M7 11h7"/></svg>
+            </span>
+            <span class="loadout__num">02</span>
+          </div>
+          <h3>Frameworks</h3>
+          <ul class="tags">
+            <li>Flutter</li><li>Flask</li>
+          </ul>
+        </article>
+
+        <article class="loadout__card reveal" style="--d:.12s">
+          <div class="loadout__top">
+            <span class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="6" rx="2"/><rect x="3" y="14" width="18" height="6" rx="2"/><path d="M7 7h.01M7 17h.01"/></svg>
+            </span>
+            <span class="loadout__num">03</span>
+          </div>
+          <h3>Tools</h3>
+          <ul class="tags">
+            <li>Git/GitHub</li><li>VS Code</li><li>Overleaf</li>
+          </ul>
+        </article>
+
+        <article class="loadout__card reveal" style="--d:.18s">
+          <div class="loadout__top">
+            <span class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="2"/><rect x="9" y="9" width="6" height="6" rx="1"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></svg>
+            </span>
+            <span class="loadout__num">04</span>
+          </div>
+          <h3>Cloud &amp; DevOps</h3>
+          <ul class="tags">
+            <li>AWS EC2</li><li>Docker</li><li>CI/CD (GitHub Actions)</li>
+          </ul>
+        </article>
+
+        <article class="loadout__card reveal" style="--d:.24s">
+          <div class="loadout__top">
+            <span class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3v12a3 3 0 0 0 3 3h9"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="6" r="3"/><circle cx="18" cy="18" r="3"/></svg>
+            </span>
+            <span class="loadout__num">05</span>
+          </div>
+          <h3>Soft skills</h3>
+          <ul class="tags">
+            <li>Leadership</li><li>Team Collaboration</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 03 MISSIONS ============ -->
+  <section class="section" id="missions">
+    <div class="wrap">
+      <header class="head reveal">
+        <p class="kicker">03 — Mission log</p>
+        <h2>Selected <em>missions</em></h2>
+        <p>Selected projects, with dates, stacks and what each one does.</p>
+      </header>
+
+      <div class="missions">
+        <article class="mission reveal">
+          <div class="mission__media">
+            <img src="assets/img/mission-01.svg" alt="Neon concept artwork" loading="lazy">
+            <span class="status status--done">January 2026</span>
+          </div>
+          <div class="mission__body">
+            <p class="mission__tag">Mission 01 &middot; Machine learning</p>
+            <h3>AI-Powered Voice &amp; Facial Emotion Detection System</h3>
+            <p>Multimodal emotion detection combining speech and facial expression analysis to improve prediction reliability.</p>
+            <details class="mission__details">
+              <summary>Details</summary>
+              <ul>
+                <li>Developed a multimodal emotion detection system combining speech and facial expression analysis to improve prediction reliability.</li>
+                <li>Engineered speech emotion recognition using HuBERT-based feature extraction with deep learning classifiers, trained and evaluated across multiple datasets.</li>
+                <li>Fused speech and facial modality predictions, improving overall robustness over single-modality approaches.</li>
+              </ul>
+            </details>
+            <ul class="tags tags--sm"><li>Python</li><li>TensorFlow</li><li>PyTorch</li><li>HuBERT</li><li>Librosa</li><li>Scikit-learn</li></ul>
+          </div>
+        </article>
+
+        <article class="mission reveal" style="--d:.08s">
+          <div class="mission__media">
+            <img src="assets/img/mission-02.svg" alt="Neon concept artwork" loading="lazy">
+            <span class="status status--done">November 2025</span>
+          </div>
+          <div class="mission__body">
+            <p class="mission__tag">Mission 02 &middot; Speech &amp; web</p>
+            <h3>Accent Classification &amp; Cuisine Recommendation System</h3>
+            <p>A HuBERT-based deep learning model that classifies Indian regional accents from speech audio, served through a Flask web app.</p>
+            <details class="mission__details">
+              <summary>Details</summary>
+              <ul>
+                <li>Built a HuBERT-based deep learning model to classify Indian regional accents from speech audio.</li>
+                <li>Developed a Flask web application supporting audio upload, real-time inference, and cuisine recommendations.</li>
+                <li>Achieved high classification accuracy and F1-score using PyTorch and Hugging Face Transformers.</li>
+              </ul>
+            </details>
+            <ul class="tags tags--sm"><li>Python</li><li>PyTorch</li><li>HuBERT</li><li>Flask</li></ul>
+          </div>
+        </article>
+
+        <article class="mission reveal" style="--d:.16s">
+          <div class="mission__media">
+            <img src="assets/img/mission-03.svg" alt="Neon concept artwork" loading="lazy">
+            <span class="status status--done">October 2025</span>
+          </div>
+          <div class="mission__body">
+            <p class="mission__tag">Mission 03 &middot; Web platform</p>
+            <h3>CineReview &ndash; Movie Review Platform</h3>
+            <p>A movie browsing UI with a Flask backend and a MySQL schema for storing and retrieving reviews.</p>
+            <details class="mission__details">
+              <summary>Details</summary>
+              <ul>
+                <li>Built a movie browsing UI in HTML, CSS, and JavaScript with a Flask backend.</li>
+                <li>Designed a MySQL schema and wrote parameterized SQL queries to store and retrieve movie reviews.</li>
+                <li>Implemented CRUD-style API endpoints with JSON responses and configured secure requests.</li>
+              </ul>
+            </details>
+            <ul class="tags tags--sm"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Flask</li><li>MySQL</li></ul>
+          </div>
+        </article>
+
+        <article class="mission reveal" style="--d:.24s">
+          <div class="mission__media">
+            <img src="assets/img/mission-04.svg" alt="Neon concept artwork" loading="lazy">
+            <span class="status status--done">September 2025</span>
+          </div>
+          <div class="mission__body">
+            <p class="mission__tag">Mission 04 &middot; Desktop app</p>
+            <h3>Weather Forecast Desktop Application</h3>
+            <p>A PyQt5 desktop application delivering real-time weather data for user-specified cities.</p>
+            <details class="mission__details">
+              <summary>Details</summary>
+              <ul>
+                <li>Built a PyQt5 desktop application delivering real-time weather data for user-specified cities.</li>
+                <li>Implemented input validation and error handling for network failures, invalid inputs, and HTTP errors, improving reliability.</li>
+                <li>Designed a responsive GUI with dynamic weather details, including temperature, humidity, wind speed, and weather conditions.</li>
+              </ul>
+            </details>
+            <ul class="tags tags--sm"><li>Python</li><li>PyQt5</li><li>OpenWeatherMap</li></ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 04 JOURNEY ============ -->
+  <section class="section section--alt" id="journey">
+    <div class="wrap">
+      <header class="head reveal">
+        <p class="kicker">04 — Progression</p>
+        <h2>The <em>journey</em></h2>
+        <p>Where I studied, where I worked, and the groups I'm part of.</p>
+      </header>
+
+      <div class="journey-grid">
+        <article class="journey-card reveal">
+          <p class="journey-card__kicker">01 — Education</p>
+          <h3>B.Tech Computer Science &amp; Engineering</h3>
+          <table class="journey-table">
+            <tbody>
+              <tr><th scope="row">Institution</th><td>Saintgits College of Engineering (Autonomous)</td></tr>
+              <tr><th scope="row">Duration</th><td>2023 — 2027</td></tr>
+              <tr><th scope="row">Semester</th><td>7</td></tr>
+              <tr><th scope="row">CGPA</th><td>7.67</td></tr>
+            </tbody>
+          </table>
+        </article>
+
+        <article class="journey-card reveal" style="--d:.08s">
+          <p class="journey-card__kicker">02 — Internship</p>
+          <h3>Flutter Developer Intern</h3>
+          <table class="journey-table">
+            <tbody>
+              <tr><th scope="row">Organisation</th><td>Kochi Metro Rail Limited (KMRL)</td></tr>
+              <tr><th scope="row">When</th><td>June 2025</td></tr>
+              <tr><th scope="row">Duration</th><td>1 month</td></tr>
+              <tr><th scope="row">Work</th><td>Frontend for the Lost &amp; Found module with reusable Flutter widgets, responsive layouts and basic MVVM architecture principles. Collaborated with peers and mentors, refining the UI design and functionality.</td></tr>
+            </tbody>
+          </table>
+        </article>
+
+        <article class="journey-card reveal" style="--d:.16s">
+          <p class="journey-card__kicker">03 — Current roles</p>
+          <h3>Roles &amp; responsibility</h3>
+          <table class="journey-table">
+            <tbody>
+              <tr><th scope="row">Membership Chair</th><td>Saintgits Web and App Development Group (SWAG) · Oct 2025 — Present</td></tr>
+              <tr><th scope="row">Public Relations Assistant</th><td>Artificial Intelligence for Understanding Research and Application (AURA) · July 2026 — Present</td></tr>
+            </tbody>
+          </table>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 05 CREDENTIALS ============ -->
+  <section class="section" id="credentials">
+    <div class="wrap">
+      <header class="head reveal">
+        <p class="kicker">05 &mdash; Credentials</p>
+        <h2>Wins &amp; <em>certifications</em></h2>
+        <p>Achievements, certifications and coursework.</p>
+      </header>
+
+      <div class="credentials">
+        <div class="cred reveal">
+          <h3>Achievements &amp; awards</h3>
+          <ul class="cred__list">
+            <li>
+              <span>2nd Place &ndash; Hack@Cooee</span>
+              <small>Organized by cooee &middot; Oct 2026</small>
+            </li>
+            <li>
+              <span>2nd Place &ndash; ASTRA 11.0 &ndash; Build-a-Bot Sprint</span>
+              <small>SJCET Palai &middot; Sep 2026</small>
+            </li>
+          </ul>
+        </div>
+
+        <div class="cred reveal" style="--d:.1s">
+          <h3>Certifications</h3>
+          <ul class="cred__list">
+            <li>
+              <span>McKinsey Forward Program</span>
+              <small>McKinsey &amp; Company &middot; Apr&ndash;June 2026</small>
+            </li>
+            <li>
+              <span>Cloud, DevOps &amp; Cybersecurity Virtual Internship</span>
+              <small>May&ndash;June 2026 &middot; AWS deployment, Docker, CI/CD automation, Linux administration, Git/GitHub, and infrastructure security fundamentals.</small>
+            </li>
+            <li>
+              <span>Cloud Computing and Distributed Systems (NPTEL)</span>
+              <small>Jan&ndash;Mar 2025 &middot; Coursework on distributed architectures, cloud models, virtualization, and scalability.</small>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 06 CONTACT ============ -->
+  <section class="section" id="contact">
+    <div class="wrap">
+      <div class="contact__panel reveal">
+        <div class="contact__glow" aria-hidden="true"></div>
+        <div class="contact__seal" aria-hidden="true">
+          <svg viewBox="0 0 200 200">
+            <defs>
+              <path id="sealPath" d="M100,100 m-80,0 a80,80 0 1,1 160,0 a80,80 0 1,1 -160,0"/>
+            </defs>
+            <text>
+              <textPath href="#sealPath" startOffset="0">FINAL YEAR · KOTTAYAM · FINAL YEAR · KOTTAYAM · FINAL YEAR · KOTTAYAM · </textPath>
+            </text>
+          </svg>
+          <span>JG</span>
+        </div>
+        <p class="kicker">06 — Contact</p>
+        <h2>Got a <em>mission</em><br>for me?</h2>
+        <p class="contact__sub">Reach me at the details below.</p>
+
+        <div class="contact__actions">
+          <a class="contact__mail" href="mailto:joelgarvaziz@gmail.com">joelgarvaziz@gmail.com</a>
+          <button class="btn btn--ghost" id="copyMail" type="button" data-mail="joelgarvaziz@gmail.com">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+            Copy address
+          </button>
+        </div>
+
+        <ul class="socials">
+          <li><a href="https://github.com/joel-garvaziz" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">GitHub <span aria-hidden="true">↗</span></a></li>
+          <li><a href="https://linkedin.com/in/joel-garvaziz" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">LinkedIn <span aria-hidden="true">↗</span></a></li>
+        </ul>
+
+        <p class="contact__note"><span class="pulse" aria-hidden="true"></span> B.Tech CSE · 2027</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<noscript>
+  <div class="noscript">This portfolio uses a little JavaScript for the intro and animations. Everything below still works without it.</div>
+</noscript>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="wrap footer__inner">
+    <div class="footer__brand">
+      <span class="brand__mark" aria-hidden="true">JG</span>
+      <div>
+        <p class="footer__name">Joel Garvaziz</p>
+        <p class="footer__meta">Portfolio 2026 &middot; Kottayam, Kerala</p>
+      </div>
+    </div>
+
+    <div class="footer__end">
+      <a class="footer__top" href="#home">Back to top <span aria-hidden="true">↑</span></a>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>

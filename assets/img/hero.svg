@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Neon Vice City style sunset with palm trees">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#08030f"/>
+      <stop offset=".28" stop-color="#1d0733"/>
+      <stop offset=".46" stop-color="#4a0c52"/>
+      <stop offset=".6" stop-color="#8f1560"/>
+      <stop offset=".71" stop-color="#d92a63"/>
+      <stop offset=".8" stop-color="#ff6a3d"/>
+      <stop offset=".88" stop-color="#ffb25e"/>
+    </linearGradient>
+    <radialGradient id="sunHalo" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#ffd24a" stop-opacity=".55"/>
+      <stop offset=".45" stop-color="#ff2e88" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#ff2e88" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffe066"/>
+      <stop offset=".22" stop-color="#ffc23d"/>
+      <stop offset=".45" stop-color="#ff7a2e"/>
+      <stop offset=".68" stop-color="#ff2e6e"/>
+      <stop offset=".88" stop-color="#d63bff"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ff8a4d" stop-opacity=".75"/>
+      <stop offset=".18" stop-color="#c92a72" stop-opacity=".65"/>
+      <stop offset=".55" stop-color="#4a0d4a"/>
+      <stop offset="1" stop-color="#0c0416"/>
+    </linearGradient>
+    <linearGradient id="cityGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2b0a3f"/>
+      <stop offset="1" stop-color="#0e0418"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ff2e88" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#ff2e88" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="soft" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="26"/></filter>
+    <filter id="soft6" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="soft2" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter>
+    <pattern id="scan" width="3" height="3" patternUnits="userSpaceOnUse">
+      <rect width="3" height="1.2" fill="#000" opacity=".22"/>
+    </pattern>
+    <mask id="sunStripes">
+      <rect width="1600" height="1000" fill="#fff"/>
+      <g fill="#000">
+        <rect x="520" y="612" width="560" height="7"/>
+        <rect x="520" y="634" width="560" height="9"/>
+        <rect x="520" y="658" width="560" height="11"/>
+        <rect x="520" y="684" width="560" height="13"/>
+        <rect x="520" y="712" width="560" height="16"/>
+        <rect x="520" y="742" width="560" height="19"/>
+        <rect x="520" y="776" width="560" height="24"/>
+      </g>
+    </mask>
+    <g id="frond">
+      <path d="M0 0C48-20 108-20 168 12c-52-9-104-1-148 14C28 18 14 8 0 0Z" fill="#08020e"/>
+      <path d="M18 4c34-6 74-4 112 10" fill="none" stroke="#2a0a3a" stroke-width="1.4" opacity=".7"/>
+    </g>
+    <g id="palm">
+      <path d="M-14 0c10-96 30-196 14-310l24-2c22 118-2 218-8 312Z" fill="#07010c"/>
+      <g transform="translate(12 -312)" fill="#07010c">
+        <use href="#frond" transform="rotate(-168)"/>
+        <use href="#frond" transform="rotate(-138)"/>
+        <use href="#frond" transform="rotate(-108)"/>
+        <use href="#frond" transform="rotate(-78) scale(.95)"/>
+        <use href="#frond" transform="rotate(-44) scale(1.04)"/>
+        <use href="#frond" transform="rotate(-12) scale(1.02)"/>
+        <use href="#frond" transform="rotate(22) scale(.94)"/>
+        <use href="#frond" transform="rotate(56) scale(.86)"/>
+        <use href="#frond" transform="rotate(-192) scale(.9)"/>
+        <circle cx="4" cy="10" r="7"/><circle cx="-10" cy="18" r="6"/><circle cx="14" cy="22" r="5"/>
+      </g>
+    </g>
+  </defs>
+
+  <!-- sky -->
+  <rect width="1600" height="1000" fill="url(#sky)"/>
+
+  <!-- stars -->
+  <g fill="#ffe9ff">
+    <circle cx="120" cy="90" r="1.6" opacity=".8"/><circle cx="240" cy="160" r="1" opacity=".5"/>
+    <circle cx="360" cy="70" r="1.2" opacity=".65"/><circle cx="470" cy="190" r="1" opacity=".4"/>
+    <circle cx="610" cy="100" r="1.7" opacity=".85"/><circle cx="720" cy="60" r="1" opacity=".5"/>
+    <circle cx="860" cy="150" r="1.2" opacity=".6"/><circle cx="980" cy="80" r="1.5" opacity=".75"/>
+    <circle cx="1110" cy="170" r="1" opacity=".45"/><circle cx="1240" cy="95" r="1.4" opacity=".7"/>
+    <circle cx="1360" cy="150" r="1" opacity=".5"/><circle cx="1490" cy="70" r="1.6" opacity=".8"/>
+    <circle cx="80" cy="230" r="1" opacity=".4"/><circle cx="300" cy="280" r="1.2" opacity=".45"/>
+    <circle cx="520" cy="240" r="1" opacity=".35"/><circle cx="1320" cy="250" r="1.2" opacity=".5"/>
+    <circle cx="1560" cy="210" r="1" opacity=".45"/><circle cx="1080" cy="280" r="1" opacity=".35"/>
+  </g>
+
+  <!-- clouds -->
+  <g filter="url(#soft)" opacity=".55">
+    <ellipse cx="300" cy="330" rx="260" ry="34" fill="#7a1a6e"/>
+    <ellipse cx="1200" cy="290" rx="300" ry="30" fill="#a11a6a"/>
+    <ellipse cx="800" cy="380" rx="380" ry="26" fill="#c22a63"/>
+    <ellipse cx="1450" cy="400" rx="220" ry="22" fill="#ff5a3c" opacity=".5"/>
+  </g>
+
+  <!-- sun halo -->
+  <circle cx="800" cy="600" r="420" fill="url(#sunHalo)"/>
+
+  <!-- sun -->
+  <g mask="url(#sunStripes)">
+    <circle cx="800" cy="600" r="196" fill="url(#sun)"/>
+  </g>
+  <circle cx="800" cy="600" r="196" fill="none" stroke="#ffd9a0" stroke-width="2" opacity=".55" filter="url(#soft6)"/>
+
+  <!-- distant skyline -->
+  <g fill="url(#cityGrad)">
+    <rect x="0" y="668" width="90" height="60"/>
+    <rect x="90" y="640" width="54" height="88"/>
+    <rect x="150" y="678" width="80" height="50"/>
+    <rect x="236" y="620" width="46" height="108"/>
+    <rect x="288" y="660" width="70" height="68"/>
+    <rect x="366" y="690" width="96" height="38"/>
+    <rect x="470" y="648" width="52" height="80"/>
+    <rect x="530" y="676" width="84" height="52"/>
+    <rect x="622" y="636" width="40" height="92"/>
+    <rect x="940" y="642" width="48" height="86"/>
+    <rect x="996" y="672" width="76" height="56"/>
+    <rect x="1080" y="630" width="42" height="98"/>
+    <rect x="1130" y="662" width="88" height="66"/>
+    <rect x="1226" y="684" width="70" height="44"/>
+    <rect x="1304" y="636" width="54" height="92"/>
+    <rect x="1366" y="670" width="92" height="58"/>
+    <rect x="1466" y="650" width="60" height="78"/>
+    <rect x="1534" y="682" width="66" height="46"/>
+  </g>
+
+  <!-- art deco towers -->
+  <g fill="#1b0629">
+    <path d="M760 728V596l40-46 40 46v132Z"/>
+    <path d="M690 728V650l26-30 26 30v78Z"/>
+    <path d="M858 728V650l26-30 26 30v78Z"/>
+  </g>
+  <g fill="#ff2e88" opacity=".85">
+    <rect x="778" y="612" width="6" height="26"/><rect x="794" y="612" width="6" height="26"/>
+    <rect x="778" y="650" width="6" height="20"/><rect x="794" y="650" width="6" height="20"/>
+    <rect x="778" y="684" width="6" height="18"/><rect x="794" y="684" width="6" height="18"/>
+  </g>
+  <g fill="#26e6c8" opacity=".75">
+    <rect x="706" y="664" width="4" height="12"/><rect x="718" y="664" width="4" height="12"/>
+    <rect x="872" y="664" width="4" height="12"/><rect x="884" y="664" width="4" height="12"/>
+  </g>
+
+  <!-- water -->
+  <rect x="0" y="728" width="1600" height="272" fill="url(#water)"/>
+  <g opacity=".8">
+    <g filter="url(#soft6)">
+      <rect x="700" y="736" width="200" height="8" rx="4" fill="#ffd24a" opacity=".9"/>
+      <rect x="676" y="758" width="248" height="6" rx="3" fill="#ff8a3d" opacity=".8"/>
+      <rect x="716" y="782" width="168" height="5" rx="3" fill="#ff2e88" opacity=".7"/>
+      <rect x="690" y="810" width="220" height="4" rx="2" fill="#ff2e88" opacity=".5"/>
+      <rect x="724" y="842" width="152" height="4" rx="2" fill="#d63bff" opacity=".4"/>
+      <rect x="700" y="878" width="200" height="3" rx="2" fill="#d63bff" opacity=".3"/>
+      <rect x="736" y="920" width="128" height="3" rx="2" fill="#26e6c8" opacity=".22"/>
+    </g>
+    <g stroke="#ff9a6a" stroke-width="2" opacity=".25">
+      <path d="M60 760h180M320 776h150M1080 764h190M1320 790h160M120 812h240M980 826h210M200 862h170M1180 872h220M80 910h200M1260 918h180M320 940h160M1000 952h240"/>
+    </g>
+  </g>
+
+  <!-- palms -->
+  <g transform="translate(150 1000) scale(1.55)"><use href="#palm"/></g>
+  <g transform="translate(1490 1000) scale(1.3)"><use href="#palm"/></g>
+  <g transform="translate(60 1000) scale(.85) rotate(6)"><use href="#palm"/></g>
+  <g transform="translate(1590 1010) scale(.9) rotate(-5)"><use href="#palm"/></g>
+
+  <!-- atmosphere -->
+  <rect width="1600" height="1000" fill="url(#scan)" opacity=".5"/>
+  <rect y="640" width="1600" height="360" fill="#05010b" opacity=".18"/>
+  <rect x="0" y="820" width="1600" height="180" fill="#05010b" opacity=".55"/>
+</svg>

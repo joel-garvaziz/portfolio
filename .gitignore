@@ -1,0 +1,19 @@
+# Private source files — never upload these
+*.pdf
+myphoto.png
+photocard.png
+
+# Local environment and editor noise
+.env
+.env.*
+*.local
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Dependencies and build output
+node_modules/
+dist/
+build/
