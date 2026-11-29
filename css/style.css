@@ -1,5 +1,5 @@
 /* ==========================================================================
-   JOEL GARVAZIZ — PORTFOLIO 2026
+   JOEL GARVAZIZ — PERSONAL WEBSITE
    Hand-written CSS. No frameworks, no build step.
    Sections: tokens · base · chrome · boot · nav · buttons · hero · band
              sections · dossier · loadout · missions · journey · contact
@@ -819,6 +819,7 @@ html[data-theme="light"] .theme-toggle__moon { opacity: 0; transform: rotate(80d
   color: var(--text-soft);
   margin-bottom: clamp(14px, 2vw, 22px);
 }
+.hero .eyebrow:empty { min-height: 1em; }
 .eyebrow .dot {
   width: 7px;
   height: 7px;

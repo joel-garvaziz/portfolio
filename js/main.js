@@ -1,5 +1,5 @@
 /* ==========================================================================
-   JOEL GARVAZIZ — PORTFOLIO 2026
+   JOEL GARVAZIZ — PERSONAL WEBSITE
    Vanilla JavaScript. No dependencies.
    ========================================================================== */
 (function () {
